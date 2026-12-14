@@ -19,17 +19,25 @@ Register Digital Ocean for VPS (Droplets) and more!
 
   <br>
 
-## 📧 Contact me
-  <!-- Kapcsolati gombok -->
-<table align="center" width="100%">
-<tr>
-<td align="center" style="padding: 30px;">
-<a href="https://csabatatrai.hu"><img src="https://img.shields.io/badge/Website-csabatatrai.hu-2C3E50?style=for-the-badge&amp;logo=google-chrome&amp;logoColor=white" alt="Website" /></a><br><br>
-<a href="https://www.linkedin.com/in/csabatatrai-datascientist/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a><br><br>
-<a href="mailto:tatraicsababprof@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-</td>
-</tr>
-</table>
+<h2 align="center">📧 Contact me</h2>
+
+<p align="center">
+  Interested in data &amp; AI platforms, agentic systems or RAG? Let's talk!
+</p>
+
+<p align="center">
+  <a href="https://csabatatrai.hu/">
+    <img src="https://img.shields.io/badge/Website-csabatatrai.hu-2C3E50?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/csabatatrai-datascientist/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:tatraicsababprof@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 </div>
 
