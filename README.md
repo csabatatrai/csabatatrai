@@ -33,15 +33,17 @@ Register Digital Ocean for VPS (Droplets) and more!
 
 </div>
 
-## 🛠️ My job
+## 🚀 Featured project
 
-As an intern alongside my university studies, I focus on the secure integration of cutting-edge AI technologies to automate and optimize enterprise workflows. My current work involves:
-- Orchestrating local (on-prem) and cloud-based LLMs
-- Using Mixture of Agents (MoA) architectures
-- Building secure RAG pipelines with vector databases and strict access controls
-- Evaluating and implementing agentic frameworks and their tool-calling capabilities
-- Developing custom adapters and middleware gateways for the Model Context Protocol (MCP) to integrate open-source enterprise software
-- Utilizing the Red Hat OpenShift AI platform for development and deployment
+<a href="https://github.com/ulx-open-source-consulting-distribution/hermes-rocketchat-team-gateway">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ulx-open-source-consulting-distribution&repo=hermes-rocketchat-team-gateway&theme=github_dark&show_owner=true" alt="hermes-rocketchat-team-gateway" />
+</a>
+
+**Creator and sole maintainer** – Rocket.Chat platform adapter for Hermes Agent, built for shared team rooms.
+
+![License](https://img.shields.io/github/license/ulx-open-source-consulting-distribution/hermes-rocketchat-team-gateway)
+![Stars](https://img.shields.io/github/stars/ulx-open-source-consulting-distribution/hermes-rocketchat-team-gateway?style=flat)
+![Release](https://img.shields.io/github/v/release/ulx-open-source-consulting-distribution/hermes-rocketchat-team-gateway)
 
 <div align="center">
 
