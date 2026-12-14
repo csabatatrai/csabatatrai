@@ -10,13 +10,22 @@
 </p>
 
 <div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" /><img src="assets/stack-light.svg" alt="Tech stack" width="100%" /></picture>
+</div>
+
+<div align="center">
   <a href="https://github.com/ulx-open-source-consulting-distribution/hermes-rocketchat-team-gateway"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-dark.svg" /><img src="assets/featured-light.svg" alt="hermes-rocketchat-team-gateway: Rocket.Chat platform adapter for Hermes Agent" width="100%" /></picture></a>
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/ulx-open-source-consulting-distribution/hermes-rocketchat-team-gateway?style=flat-square&color=A81022" alt="Stars" />
-  <img src="https://img.shields.io/github/v/release/ulx-open-source-consulting-distribution/hermes-rocketchat-team-gateway?style=flat-square&color=A81022" alt="Release" />
-  <img src="https://img.shields.io/github/license/ulx-open-source-consulting-distribution/hermes-rocketchat-team-gateway?style=flat-square&color=A81022" alt="License" />
+  <img src="https://img.shields.io/github/stars/ulx-open-source-consulting-distribution/hermes-rocketchat-team-gateway?style=for-the-badge&color=c4102b&labelColor=141724" alt="Stars" />
+  <img src="https://img.shields.io/github/v/release/ulx-open-source-consulting-distribution/hermes-rocketchat-team-gateway?style=for-the-badge&color=c4102b&labelColor=141724" alt="Release" />
+  <img src="https://img.shields.io/github/license/ulx-open-source-consulting-distribution/hermes-rocketchat-team-gateway?style=for-the-badge&color=c4102b&labelColor=141724" alt="License" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/csabatatrai/ecommerce-customer-segmentation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/segmentation-dark.svg" /><img src="assets/segmentation-light.svg" alt="E-commerce customer segmentation" width="49%" /></picture></a>
+  <a href="https://github.com/csabatatrai/chess-pgn-analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chess-dark.svg" /><img src="assets/chess-light.svg" alt="AI-powered chess analysis" width="49%" /></picture></a>
 </p>
 
 <p align="center">
