@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://csabatatrai.hu/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" /><img src="assets/hero-light.svg" alt="Csaba A. Tátrai, Data and AI Platform Engineering Intern at ULX" width="100%" /></picture></a>
+  <a href="https://csabatatrai.hu/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" /><img src="assets/hero-light.svg" alt="Csaba A. Tátrai, AI Platform Engineer" width="100%" /></picture></a>
 </div>
 
 <p align="center">
